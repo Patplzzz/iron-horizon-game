@@ -6,7 +6,7 @@ A free real-time military sandbox on a 3D globe, for Windows and Android. It was
 
 **Windows, without the launcher:** load the ZIP from the [newest release](https://github.com/Patplzzz/iron-horizon-game/releases/latest), unpack it and start ARMATERRA.exe.
 
-**Android 9 or newer:** open the [newest release](https://github.com/Patplzzz/iron-horizon-game/releases/latest) on your phone and load the .apk. The whole game is inside.
+**Android 9 or newer:** open the [newest release](https://github.com/Patplzzz/iron-horizon-game/releases/latest) on your phone and load the Android ZIP. Unpack it and open the .apk inside. The whole game is in it.
 
 The other files are what the launcher fetches. Bugs and ideas: [Discord](https://discord.gg/Ym8z595QPt)
 
